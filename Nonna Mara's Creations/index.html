@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nonna Mara's Creations</title>
+
+    <meta name="description" content="Scopri Nonna Mara's Creations, un mondo di peluche fatti con amore.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Nonna Mara's Creations</div>
+
+        <nav>
+            <a href="#home" data-i18n="home">Home</a>
+            <a href="#shop" data-i18n="shop">Creazioni</a>
+            <a href="#about" data-i18n="about">Chi siamo</a>
+            <a href="#contact" data-i18n="contact">Contatti</a>
+        </nav>
+
+        <select id="languageSelect" aria-label="Choose language">
+            <option value="it">🇮🇹 Italiano</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="de">🇩🇪 Deutsch</option>
+        </select>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="welcome" data-i18n="welcome">Fatti con amore</p>
+
+                <h1 data-i18n="heading">
+                    Un mondo pieno di tenerezza!
+                </h1>
+
+                <p data-i18n="description">
+                    Scopri la nostra collezione di peluche.
+                </p>
+
+                <a href="#shop" class="button" data-i18n="explore">
+                    Scopri la collezione
+                </a>
+            </div>
+        </section>
+
+        <section id="shop">
+            <h2 data-i18n="collection">La nostra collezione</h2>
+
+            <p class="section-description" data-i18n="collectionText">
+                Scopri i nostri adorabili peluche.
+            </p>
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Cerca un peluche..."
+                data-i18n-placeholder="search"
+                aria-label="Search products"
+            >
+
+            <div id="products"></div>
+        </section>
+
+        <section id="about">
+            <div class="about-content">
+                <p class="welcome" data-i18n="aboutSmall">La nostra storia</p>
+
+                <h2 data-i18n="aboutTitle">Chi siamo</h2>
+
+                <p data-i18n="aboutText">
+                    Benvenuti da Nonna Mara's Creations!
+                    Scopri il nostro mondo di peluche e tenerezza.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact">
+
+            <h2 data-i18n="contactTitle">Contattaci</h2>
+
+            <p data-i18n="contactText">
+                Hai trovato la tua creazione preferita?
+                Contattaci per maggiori informazioni.
+            </p>
+
+            <div class="contact-details">
+
+                <a href="mailto:marapenetti@gmail.com" class="email-link">
+                    marapenetti@gmail.com
+                </a>
+
+                <div class="social-links">
+
+                    <!-- Replace # with the Facebook Marketplace link later -->
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        Facebook Marketplace
+                    </a>
+
+                    <!-- Replace # with the Instagram link later -->
+                    <a href="#" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Nonna Mara's Creations</p>
+
+        <p class="footer-small" data-i18n="footer">
+            Realizzato con amore.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
